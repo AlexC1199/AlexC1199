@@ -1,6 +1,6 @@
-# Ciao, sono Alessio
+# Ciao, sono Alessio Cionco
 
-Laureato in Informatica alla Sapienza Università di Roma. Cerco la prima esperienza nello sviluppo software o nella consulenza IT, a Roma e dintorni.
+Laureato in Informatica alla Sapienza Università di Roma. 
 
 ## Cosa so usare
 
